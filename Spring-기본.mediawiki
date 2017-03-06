@@ -1,0 +1,6 @@
+=== Spring을 왜 쓰는가? ===
+
+ OOP에서 추구하는 Object reuse를 용이하게 하도록,
+ Object 간 의존성을 최대한 약하게 만들기 위해 만들어진 프레임워크.
+
+=== 주요 Annotation 정리 ===
