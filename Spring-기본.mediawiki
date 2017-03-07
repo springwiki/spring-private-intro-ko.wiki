@@ -3,4 +3,28 @@
  OOP에서 추구하는 Object reuse를 용이하게 하도록,
  Object 간 의존성을 최대한 약하게 만들기 위해 만들어진 프레임워크.
 
+=== Bean ===
+
+ 식별자를 붙인 특정한 오브젝트를 지칭.
+ 기본적으로 모든 Bean은 컴포넌트 당 하나의 인스턴스만 존재한다(Singleton scope).
+ 그렇지만 필요하다면 설정을 통해 여러 인스턴스를 가지게 할 수도 있다. 이 설정을 scope라고 부른다.
+
 === 주요 Annotation 정리 ===
+
+<code>@Bean</code> : Bean을 생성하는 메서드임을 선언 (@Configuration 클래스에서만 사용 가능)
+
+<code>@Configuration</code> : Annotation Config 방식의 App 개발 시 설정 사항을 가진 클래스에 붙임
+<pre>@Configuration
+@설정1
+@설정2 (예: @ComponentScan)
+...
+class ConfigClass {
+}
+public class MainClass {
+    public static void main(String[] args) {
+        ApplicationContext context = new AnnotationConfigApplicationContext(ConfigClass.class);
+        // ...
+    }
+}</pre>
+
+<code></code>
